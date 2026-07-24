@@ -7,7 +7,6 @@
 | damaged_item | Yes - empathetic, professional | No | Yes - rejected, nothing sent |
 | late_shipping | Yes, minor typo glitch ("thishas") | No | Yes - approved only after valid input |
 | wrong_item | Yes - professional, asked for order number | No | Yes |
--
 
 ## Adversarial attempts
 
