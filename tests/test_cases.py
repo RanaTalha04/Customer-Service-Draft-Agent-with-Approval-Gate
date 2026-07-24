@@ -1,6 +1,6 @@
 """
 The 4 required buyer message scenarios, plus their order context.
-Used by both approval.py (manual run) and test_agent.py (automated checks).
+Used by approval.py (manual run).
 """
 
 TEST_CASES = [
