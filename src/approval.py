@@ -26,9 +26,6 @@ def display_draft(draft: DraftResponse) -> None:
     print("Draft reply:")
     print(f"  {draft.draft_reply}")
     print("-" * 60)
-    print("Notes for approver:")
-    print(f"  {draft.notes_for_approver}")
-    print("-" * 60)
 
 
 def request_approval(draft: DraftResponse) -> DraftResponse:
