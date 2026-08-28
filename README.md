@@ -74,7 +74,3 @@ The repository includes four sample scenarios in tests/test_cases.py:
 - late shipping
 - wrong item
 - general question
-
-## Notes
-
-This is a prototype and not a production customer-support system. It is designed to show how a draft-first workflow can be built around a local LLM while keeping a human approval checkpoint in place.
